@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ej_recursividad_Estilo_final/Ej_recursividad_Estilo_final.vcxproj" />
+</Solution>
